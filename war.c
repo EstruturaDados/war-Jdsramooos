@@ -6,7 +6,7 @@
 #include <string.h>
 
 // --- Constantes Globais --- 
-#define MAX_TERRITORIOS 2
+#define MAX_TERRITORIOS 5
 #define TAM_NOME 30
 #define TAM_COR 10
 
